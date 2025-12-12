@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Create Tracking Link</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+ 
+<body>
+ 
+<h2>Create Driver Tracking Link</h2>
+ 
+<input id="driverName" placeholder="Driver Name">
+<input id="driverPhone" placeholder="Driver Phone">
+<input id="vehicleNo" placeholder="Vehicle Number">
+<button id="generateLinkBtn">Generate Tracking Link</button>
+ 
+<div id="generatedLinkBox" class="hidden">
+<p>Send this link to the driver:</p>
+<input id="trackingLink" readonly>
+<button onclick="copyTrackingLink()">Copy</button>
+</div>
+ 
+<br><br>
+<a href="/map"><button>Open Admin Live Map</button></a>
+ 
+<script src="js/config.js"></script>
+<script src="js/admin.js"></script>
+ 
+</body>
+</html>
